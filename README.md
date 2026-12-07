@@ -38,3 +38,11 @@ The site deploys on Vercel. Push to `main` and Vercel builds and publishes autom
 ## Design system
 
 See `DESIGN.md` for the documented visual system: colors, type, spacing, components and the rules that keep the site consistent (the blue never speaks on navy, grey hairlines, flat navy fields, WhatsApp as the exit).
+
+---
+
+## Built by Tangison
+
+Website designed and built by [Tangison](https://tangison.com) — Tangison Studio, Windhoek, Namibia.
+
+**Website:** [tangison.com](https://tangison.com) · **Studio:** [studio.tangison.com](https://studio.tangison.com)
